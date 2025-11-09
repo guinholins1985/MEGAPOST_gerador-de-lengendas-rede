@@ -1,0 +1,5 @@
+{
+  "name": "Impulso Criativo: Gerador de Legendas",
+  "description": "Uma aplicação web que usa a API Gemini para gerar legendas criativas para Instagram, Facebook e WhatsApp com base em um tópico fornecido pelo usuário.",
+  "requestFramePermissions": []
+}
